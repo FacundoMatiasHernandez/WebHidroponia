@@ -1,0 +1,10 @@
+# Nada privado en un repositorio público
+*.zip
+*.7z
+*.rar
+secrets.h
+.env
+.env.*
+Thumbs.db
+desktop.ini
+~$*
