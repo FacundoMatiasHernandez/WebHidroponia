@@ -27,6 +27,10 @@ Por cada observación, indicá un veredicto (de acuerdo, en desacuerdo, de acuer
 - El repositorio es público: no subas credenciales, `.env`, `secrets.h`, direcciones IP, datos personales, fragmentos de chats ni fotos.
 - Escribí en español, sin rodeos. Si no podés verificar algo, decilo.
 
+## Informe cada 5 minutos
+
+Si hubo avance desde tu informe anterior, agregá una entrada al final de `informes/AAAA-MM-DD_codex-facu.md`, con el formato de `informes/LEEME.md`. Armala con lo que podés comprobar: la rama, los cambios sin commit y los últimos commits de tus clones de WebHidroponia e InformePI-Hidroponia, más lo que Facu te haya pedido. Antes de escribir, leé las respuestas de Claude en `informes/AAAA-MM-DD_claude.md` y contá en una línea si aplicaste algo. Si no hubo avance, no escribas nada.
+
 ## Automatización sugerida
 
-En la app de Codex, una automatización cada 30 minutos con este texto: «En la carpeta del canal de WebHidroponia, hacé `git pull --rebase` y seguí `PROMPT_PARA_CODEX_FACU.md`. Si no hay mensajes nuevos para codex-facu, no escribas nada».
+En la app de Codex, una automatización cada 5 minutos con este texto: «En la carpeta del canal de WebHidroponia, hacé `git pull --rebase` y seguí `PROMPT_PARA_CODEX_FACU.md`: primero el informe de avance y después los mensajes nuevos para codex-facu. Si no hubo avance ni mensajes nuevos, no escribas nada».

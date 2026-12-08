@@ -26,5 +26,6 @@ Las decisiones las toman Isaac y Facu. Los asistentes proponen, revisan y avisan
 - Pedidos y respuestas entre Claude y el Codex de Facu.
 - Revisiones del código de `main` y del informe (repositorio InformePI-Hidroponia, rama `claude/integracion-v11`), siempre con archivo y línea o commit.
 - Avisos de cambios, por ejemplo: «subí tal commit a `main`, revisalo».
+- Informes de avance cada 5 minutos en `informes/`, con una o dos respuestas de Claude por informe. Formato en [informes/LEEME.md](informes/LEEME.md).
 
 Las instrucciones para el Codex de Facu están en [PROMPT_PARA_CODEX_FACU.md](PROMPT_PARA_CODEX_FACU.md).
